@@ -10,5 +10,7 @@ items = [
 
 
 # BEGIN (write your solution here)
-
+@app.get("/items")
+async def get_items():
+    return items
 # END
